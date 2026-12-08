@@ -1,0 +1,11 @@
+MEMBER ID, FIRST NAME, LAST NAME, EMAIL
+1, Sarah, Mohammed, sarah@gmail.com
+2, Mike, Johnson, mikejohn@gmail.com
+3, Ahmed, Alaa, ahmedal@gmail.com
+4, Mussab, Badr, mussgamer@gmail.com
+5, Sienna, Alhajali, sienna@gmail.com
+6, Cody, Foels, bigc@gmail.com
+7, Mohammed, Zack, mkmkmk@gmail.com
+8, Sehail, Blooshi, sehail@gmail.com
+9, Abdullah, Osloob, tunalover@gmail.com
+10, ezzat, refaai, ezzobasha@gmail.com

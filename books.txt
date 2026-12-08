@@ -1,0 +1,12 @@
+Title, Author, ISBN, Available
+Harry Potter, J.K Rowling, 12345, True
+The Count of Monte Cristo, Alexandre Dumas, 67927, True
+1984, George Orwell, 67928, True
+To Kill a Mockingbird, Harper Lee, 67929, True
+The Great Gatsby, F. Scott Fitzgerald, 67930, True
+Crime and Punishment, Fyodor Dostoevsky, 67931, True
+The Brothers Karamazov, Fyodor Dostoevsky, 67932, True
+The Lord of the Rings, J.R.R. Tolkien, 67933, True
+One Hundred Years of Solitude, Gabriel Garcia Marquez, 67934, True
+The Little Prince, Antoine de Saint-Exupery, 67935, True
+The Alchemist, Paulo Coelho, 67936, True
